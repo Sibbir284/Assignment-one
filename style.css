@@ -1,0 +1,72 @@
+/* shared styleS */
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.font-open-sans{    
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+/* main style  */
+
+header{
+    background-color: white;
+    padding-bottom: 10px;
+}
+
+nav{
+    /* border: 1px red solid; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 130px;     
+ padding-left: 120px; 
+ padding-top: 16px;
+ padding-bottom: 16px;
+}
+
+nav .menu{
+    display: flex;
+    list-style-type: none; 
+    justify-content: space-between;
+    align-items: center;
+    /* padding-right: 120px; */
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 0px auto;
+    gap: 30px;
+}
+
+nav .menu a{
+    text-decoration: none;
+    color: black;
+    font-weight: 460;
+}
+
+nav .btn{
+    color:white;
+    background-color: green;
+    border-radius: 6px;
+    border: none;
+    padding: 15px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    align-items: center;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: rgb(23, 190, 23);
+}
+
+.get-btn{
+    padding-right: 120px;
+}
+
